@@ -1,0 +1,326 @@
+*{ 
+    font-size: 20px;
+    
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+.d1{
+    width: 200px;
+    height: 100px;
+    background-color:whitesmoke;
+    margin: 10px;
+      border: 2px solid black;
+    padding-left: 12px;
+     position: absolute;
+      left:     0%;
+}
+.d2{
+    width:200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+    border: 2px solid black;
+     position: absolute;
+      left: 40%;
+}
+.d3{
+    width: 200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+      border: 2px solid black;
+      position: absolute;
+      left: 80%;
+}
+.divv{
+    position: relative;
+}
+ .d1:hover{
+    background-color: grey;
+ }
+  .d2:hover{
+    background-color: grey;
+ }
+
+  .d3:hover{
+    background-color: grey;
+ }
+ .d4{
+    position: absolute;
+    margin-top:20% ;
+    left: 70%;
+    background-color: gray;
+
+ }
+ .d5{
+    position: absolute;
+    margin-top:20% ;
+    left: 40%;
+    
+     padding-left: 5px;
+ }
+ .d6{
+    position: absolute;
+    margin-top:20% ;
+ 
+    right: 70%;
+  
+    padding-left: 12px;
+ }
+ .divv2{
+    position: relative;
+ }
+.d4::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.d4:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+.d5::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color: gray;
+    transition: 1s;
+    top: 0;
+    right:   0;
+    
+}
+.d5:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+ opacity: 0.5;
+} 
+.d6::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+    right:   0;
+    opacity: 0.5;
+}
+.d6:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+ opacity: 0.5;
+} 
+p{
+    text-align: center;
+}
+.dd1{
+    width: 200px;
+    height: 100px;
+    background-color:whitesmoke;
+    margin: 10px;
+      border: 2px solid black;
+    padding-left: 12px;
+     position: absolute;
+      left:     0%;
+}
+.dd2{
+    width:200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+    border: 2px solid black;
+     position: absolute;
+      left: 40%;
+}
+.dd3{
+    width: 200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+      border: 2px solid black;
+      position: absolute;
+      left: 80%;
+}
+.dd4{
+    width: 200px;
+    height: 100px;
+    background-color:whitesmoke;
+    margin: 10px;
+      border: 2px solid black;
+    padding-left: 12px;
+     position: absolute;
+      left:     0%;
+}
+.dd5{
+    width:200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+    border: 2px solid black;
+     position: absolute;
+      left: 40%;
+}
+.dd6{
+    width: 200px;
+    height: 100px;
+    background-color: whitesmoke;
+     margin: 10px;
+    padding-left: 12px;
+      border: 2px solid black;
+      position: absolute;
+      left: 80%;
+}
+.divv3{
+    position: relative;
+}
+.dd1, .dd2, .dd3 {
+    top: 0;
+}
+
+.dd4, .dd5, .dd6 {
+    top: 140px; 
+}
+.coffee-section{
+  display: flex;
+  align-items: center; 
+  gap: 30px;          
+}
+
+.coffee-section img{
+  width: 300px;
+  height: auto;
+}
+
+.coffee-section .pp{
+  margin: 0;          
+  line-height: 1.6;
+}
+.coffee-section::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:grey;
+    transition: 1s;
+    top: 0;
+    opacity: 0.5;
+    right:   0;
+}
+.coffee-section:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+ opacity: 0.5;
+} 
+
+.dd1::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd1:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+
+.dd2::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd2:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+.dd3::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 2s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd3:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+.dd4::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd4:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+.dd5::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd5:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
+.dd6::after{
+    position: absolute;
+    content:"" ;
+    width: 100%;
+    height: 0;
+    background-color:gray;
+    transition: 1s;
+    top: 0;
+  opacity: 0.5;
+    right:   0;
+}
+.dd6:hover::after
+{ width: 100%; /*hol sbteen width wl height*/
+ height: 100%;
+opacity: 0.5;
+} 
